@@ -21,6 +21,11 @@
   scroll-behavior: smooth;
 }
 
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 @media(width < 550px) {
   .pageContainer {
     text-align: center;
@@ -28,12 +33,14 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    max-width: 100%;
+    overflow-x: clip;
   }
 
   .header {
     width: 100%;
     height: fit-content;
-    background-color: #ff000075;
+    background-color: #c04a1b;
     position: fixed;
     top: 0;
     z-index: 50;
@@ -60,7 +67,7 @@
   .footer {
     width: 100%;
     height: fit-content;
-    background-color: #a03a11;
+    background-color: #c04a1b;
     display: flex;
     justify-content: space-evenly;
     padding: 12px 0px;
@@ -73,7 +80,7 @@
     width: 50px;
     height: auto;
     transition: 0.1s;
-    filter: brightness(150%);
+    filter: brightness(200%);
   }
 
   .container-book {
