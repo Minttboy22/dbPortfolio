@@ -24,6 +24,7 @@
 html, body {
   max-width: 100%;
   overflow-x: clip;
+  scroll-behavior: smooth;
 }
 
 @media(width < 550px) {
@@ -56,6 +57,20 @@ html, body {
     gap: 40px;
     margin-top: 50px;
     margin-bottom: 200px;
+    font-size: 32px;
+  }
+
+  .blocksContainer a {
+    text-decoration: none;
+    color: white;
+  }
+
+  .block1, .block2, .block3 {
+    transition: 0.1s;
+  }
+
+  .blocksContainer .block1:hover, .blocksContainer .block2:hover, .blocksContainer .block3:hover {
+    font-size: 40px;
   }
 
   .block1 {
@@ -81,7 +96,7 @@ html, body {
     background-image: linear-gradient(
     90deg,
     rgba(31, 212, 158, 0.85),
-    rgba(14, 136, 109, 0.85) 75%,
+    rgba(14, 136, 109, 0.85) 30%,
     rgba(31, 212, 158, 0.85)
     );
     background-size: 200% 100%;
@@ -118,25 +133,23 @@ html, body {
     }
   }
 
-  /*.blockButton {
-    width: 100%;
-    height: 100px;
-    background-color: #41c57e;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }*/
-
   .footer {
     width: 100%;
     height: fit-content;
-    background-color: #c04a1b;
+    background-color: transparent;
     display: flex;
     justify-content: space-evenly;
     padding: 12px 0px;
     position: fixed;
     bottom: 0;
     z-index: 20;
+  }
+
+  .social {
+    background-color: #c04a1b;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: -6px 6px 4px#4e1e0b90;
   }
 
   .social img {
@@ -155,7 +168,7 @@ html, body {
 
   #book {
     background: transparent;
-    filter: drop-shadow(-10px 20px 12px #000000);
+    filter: drop-shadow(-8px 16px 12px #041d0f);
     transform: scale(1.25);
   }
 
@@ -189,7 +202,7 @@ html, body {
     display: flex;
     flex-wrap: wrap;
     padding: 20px;
-    margin-top: 60px;
+    /*margin-top: 60px;*/
     margin-bottom: 100px;
     gap: 20px;
     justify-content: center;
@@ -201,7 +214,7 @@ html, body {
     background-color: #00ff0075;
     transition: 0.1s;
     border-radius: 4px;
-    box-shadow: -4px 4px 8px #032703;
+    box-shadow: -4px 4px 8px #041d0f;
     filter: brightness(66%);
   }
 
@@ -276,6 +289,23 @@ html, body {
     margin-top: 100px;
   }
 
+  .sobreMiEspacio {
+    background-color: transparent;
+    color: transparent;
+    width: 100%;
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .sketchbookEspacio {
+    background-color: transparent;
+    color: white;
+    font-size: 32px;
+    width: 100%;
+    height: auto;
+    padding: 120px 0 80px 0;
+  }
+
   </style>
 
 </head>
@@ -285,18 +315,27 @@ html, body {
   <div class="header"><h1>Minttboy</h1></div>
   <div class="textoInt">Seleccioná una opción debajo</div>
   <div class="blocksContainer">
-      <div class="blockButton block1"><h2>Sobre mi</h2></div>
-      <div class="blockButton block2"><h2>Sketchbook</h2></div>
-      <div class="blockButton block3"><h2>Dibujos digitales</h2></div>
+      <a href="#scrollSobreMi">
+        <div class="blockButton block1">Sobre mi</div></a>
+      <a href="#scrollSketchbook">
+      <div class="blockButton block2">Sketchbook</div></a>
+      <a href="#scrollDD">
+        <div class="blockButton block3">Dibujos digitales</div></a>
   </div>
 
   <div class="sobreMiContainer">
+    <section id="scrollSobreMi">
+    <div class="sobreMiEspacio">-</div>
     <div class="sobreMi"><img src="https://lh3.googleusercontent.com/d/19Pdlqr5dHfmPcBr5uSCk-5mlpxS910Pn"></div>
     <div class="sobreMi"><img src="https://lh3.googleusercontent.com/d/11LN8DDqjarP29u7sn2RjxNyI0lMslyqJ"></div>
     <div class="sobreMi"><img src="https://lh3.googleusercontent.com/d/1VjmXd0OVr5a-24kHfTwrKEWFoFEn6w40"></div>
+    </section>
   </div>
 
+  <section id="scrollSketchbook"></section>
+
   <div class="sketchbookContainer">
+    <div class="sketchbookEspacio">Dá vuelta las páginas<br>con tu dedo</div>
     <div class="container-book">
       <div id="book">
         <div class="my-page">
@@ -351,6 +390,7 @@ html, body {
     </div>
   </div>
 
+  <section id="scrollDD"></section>
   <div class="ddContainer">
     <img class="dibujoDigital dd1" src="https://lh3.googleusercontent.com/d/1y_eDYR6rySnd58DrXcCztQSHQzaheA7C">
     <img class="dibujoDigital dd2" src="https://lh3.googleusercontent.com/d/1A3_eDnWwTcYcVxBPaJbnvacdbUaMMTBq">
