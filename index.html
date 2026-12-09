@@ -161,7 +161,7 @@ html, body {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 350px;
+    margin-bottom: 450px;
   }
 
   #book {
@@ -216,8 +216,9 @@ html, body {
     filter: brightness(66%);
   }
 
-  .dibujoDigital:hover {
+  .dibujoDigital.activa {
     filter: brightness(100%);
+    z-index: 10;
   }
 
   .dd1, .dd2, .dd3, .dd4, .dd5, .dd6, .dd7, .dd8 {
@@ -368,53 +369,66 @@ html, body {
     }
   }
 
-  .dd1:hover {
-    /*transform: translateX(56%) translateY(60%) scale(2.5);*/
+  .dd1.activa { animation: float1 2s infinite alternate; }
+  .dd2.activa { animation: float2 2s infinite alternate; }
+  .dd3.activa { animation: float3 2s infinite alternate; }
+  .dd4.activa { animation: float4 2s infinite alternate; }
+  .dd5.activa { animation: float5 2s infinite alternate; }
+  .dd6.activa { animation: float6 2s infinite alternate; }
+  .dd7.activa { animation: float7 2s infinite alternate; }
+  .dd8.activa { animation: float8 2s infinite alternate; }
+
+  .dd-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9; 
+    background: transparent;
+  }
+
+  .dd-overlay.visible {
+    display: block;
+  }
+
+  /*.dd1:hover {
     z-index: 10;
     animation: float1 2s infinite alternate;
   }
 
   .dd2:hover {
-    /*transform: translateX(-56%) translateY(60%) scale(2.5);*/
     z-index: 10;
     animation: float2 2s infinite alternate;
   }
 
   .dd3:hover {
-    /*transform: translateX(56%) translateY(0%) scale(2.5);*/
     z-index: 10;
     animation: float3 2s infinite alternate;
   }
 
   .dd4:hover {
-    /*transform: translateX(-56%) translateY(0%) scale(2.5);*/
     z-index: 10;
     animation: float4 2s infinite alternate;
   }
 
   .dd5:hover {
-    /*transform: translateX(56%) translateY(-10%) scale(2.5);*/
     z-index: 10;
     animation: float5 2s infinite alternate;
   }
 
   .dd6:hover {
-    /*transform: translateX(-56%) translateY(-10%) scale(2.5);*/
     z-index: 10;
     animation: float6 2s infinite alternate;
   }
 
   .dd7:hover {
-    /*transform: translateX(56%) translateY(-120%) scale(2.5);*/
     z-index: 10;
     animation: float7 2s infinite alternate;
   }
 
   .dd8:hover {
-    /*transform: translateX(-56%) translateY(-120%) scale(2.5);*/
     z-index: 10;
     animation: float8 2s infinite alternate;
-  }
+  }*/
 
   .sobreMiContainer {
     display: flex;
@@ -594,6 +608,7 @@ html, body {
 
   <section id="scrollDD"></section>
   <div class="ddContainer">
+    <div id="ddOverlay" class="dd-overlay"></div>
     <img class="dibujoDigital dd1" src="https://lh3.googleusercontent.com/d/1y_eDYR6rySnd58DrXcCztQSHQzaheA7C">
     <img class="dibujoDigital dd2" src="https://lh3.googleusercontent.com/d/1A3_eDnWwTcYcVxBPaJbnvacdbUaMMTBq">
     <img class="dibujoDigital dd3" src="https://lh3.googleusercontent.com/d/10LUQbI5F4M7MaCuLAND-uixaaGHU96mb">
@@ -644,6 +659,37 @@ html, body {
       pageFlip.loadFromHTML(document.querySelectorAll('.my-page'));
     }
   });
+</script>
+
+<script>
+
+const dibujos = document.querySelectorAll('.dibujoDigital');
+const overlay = document.getElementById('ddOverlay');
+
+function cerrarZoom() {
+  dibujos.forEach((img) => img.classList.remove('activa'));
+  if (overlay) overlay.classList.remove('visible');
+}
+
+dibujos.forEach((dibujo) => {
+  dibujo.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const yaEstabaActiva = dibujo.classList.contains('activa');
+    cerrarZoom();
+    if (!yaEstabaActiva) {
+      dibujo.classList.add('activa');
+      if (overlay) overlay.classList.add('visible');
+    }
+  });
+});
+
+if (overlay) {
+  overlay.addEventListener('click', (e) => {
+    e.stopPropagation();
+    cerrarZoom();
+  });
+}
+
 </script>
 
 </body>
