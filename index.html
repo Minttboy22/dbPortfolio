@@ -58,7 +58,7 @@ html, body {
     flex-direction: column;
     gap: 40px;
     margin-top: 50px;
-    margin-bottom: 200px;
+    margin-bottom: 250px;
     font-size: 32px;
   }
 
@@ -69,10 +69,6 @@ html, body {
 
   .block1, .block2, .block3 {
     transition: 0.1s;
-  }
-
-  .blocksContainer .block1:hover, .blocksContainer .block2:hover, .blocksContainer .block3:hover {
-    font-size: 40px;
   }
 
   .block1 {
@@ -165,13 +161,13 @@ html, body {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 200px;
+    margin-bottom: 350px;
   }
 
   #book {
     background: transparent;
     filter: drop-shadow(-8px 16px 12px #041d0f);
-    transform: scale(1.4);
+    transform: scale(1.6);
   }
 
   .my-page {
@@ -228,44 +224,196 @@ html, body {
     z-index: 5;
   }
 
+  @keyframes float1 {
+    0% {
+      transform: translateX(56%) translateY(60%) scale(2.5);
+    }
+    25% {
+      transform: translateX(55%) translateY(61%) scale(2.5);
+    }
+    50% {
+      transform: translateX(54%) translateY(60%) scale(2.5);
+    }
+    75% {
+      transform: translateX(57%) translateY(59%) scale(2.5);
+    }
+    100% {
+      transform: translateX(56%) translateY(60%) scale(2.5);
+    }
+  }
+
+  @keyframes float2 {
+    0% {
+      transform: translateX(-56%) translateY(60%) scale(2.5);
+    }
+    25% {
+      transform: translateX(-55%) translateY(61%) scale(2.5);
+    }
+    50% {
+      transform: translateX(-54%) translateY(60%) scale(2.5);
+    }
+    75% {
+      transform: translateX(-57%) translateY(59%) scale(2.5);
+    }
+    100% {
+      transform: translateX(-56%) translateY(60%) scale(2.5);
+    }
+  }
+
+  @keyframes float3 {
+    0% {
+      transform: translateX(56%) translateY(0%) scale(2.5);
+    }
+    25% {
+      transform: translateX(55%) translateY(1%) scale(2.5);
+    }
+    50% {
+      transform: translateX(54%) translateY(0%) scale(2.5);
+    }
+    75% {
+      transform: translateX(57%) translateY(-1%) scale(2.5);
+    }
+    100% {
+      transform: translateX(56%) translateY(0%) scale(2.5);
+    }
+  }
+
+  @keyframes float4 {
+    0% {
+      transform: translateX(-56%) translateY(0%) scale(2.5);
+    }
+    25% {
+      transform: translateX(-55%) translateY(1%) scale(2.5);
+    }
+    50% {
+      transform: translateX(-54%) translateY(0%) scale(2.5);
+    }
+    75% {
+      transform: translateX(-57%) translateY(-1%) scale(2.5);
+    }
+    100% {
+      transform: translateX(-56%) translateY(0%) scale(2.5);
+    }
+  }
+
+  @keyframes float5 {
+    0% {
+      transform: translateX(56%) translateY(-10%) scale(2.5);
+    }
+    25% {
+      transform: translateX(55%) translateY(-9%) scale(2.5);
+    }
+    50% {
+      transform: translateX(54%) translateY(-10%) scale(2.5);
+    }
+    75% {
+      transform: translateX(57%) translateY(-11%) scale(2.5);
+    }
+    100% {
+      transform: translateX(56%) translateY(-10%) scale(2.5);
+    }
+  }
+
+  @keyframes float6 {
+    0% {
+      transform: translateX(-56%) translateY(-10%) scale(2.5);
+    }
+    25% {
+      transform: translateX(-55%) translateY(-9%) scale(2.5);
+    }
+    50% {
+      transform: translateX(-54%) translateY(-10%) scale(2.5);
+    }
+    75% {
+      transform: translateX(-57%) translateY(-11%) scale(2.5);
+    }
+    100% {
+      transform: translateX(-56%) translateY(-10%) scale(2.5);
+    }
+  }
+
+  @keyframes float7 {
+    0% {
+      transform: translateX(56%) translateY(-120%) scale(2.5);
+    }
+    25% {
+      transform: translateX(55%) translateY(-119%) scale(2.5);
+    }
+    50% {
+      transform: translateX(54%) translateY(-120%) scale(2.5);
+    }
+    75% {
+      transform: translateX(57%) translateY(-121%) scale(2.5);
+    }
+    100% {
+      transform: translateX(56%) translateY(-120%) scale(2.5);
+    }
+  }
+
+  @keyframes float8 {
+    0% {
+      transform: translateX(-56%) translateY(-120%) scale(2.5);
+    }
+    25% {
+      transform: translateX(-55%) translateY(-119%) scale(2.5);
+    }
+    50% {
+      transform: translateX(-54%) translateY(-120%) scale(2.5);
+    }
+    75% {
+      transform: translateX(-57%) translateY(-121%) scale(2.5);
+    }
+    100% {
+      transform: translateX(-56%) translateY(-120%) scale(2.5);
+    }
+  }
+
   .dd1:hover {
-    transform: translateX(59.5%) translateY(60%) scale(2);
+    /*transform: translateX(56%) translateY(60%) scale(2.5);*/
     z-index: 10;
+    animation: float1 2s infinite alternate;
   }
 
   .dd2:hover {
-    transform: translateX(-59.5%) translateY(60%) scale(2);
+    /*transform: translateX(-56%) translateY(60%) scale(2.5);*/
     z-index: 10;
+    animation: float2 2s infinite alternate;
   }
 
   .dd3:hover {
-    transform: translateX(59.5%) translateY(0%) scale(2);
+    /*transform: translateX(56%) translateY(0%) scale(2.5);*/
     z-index: 10;
+    animation: float3 2s infinite alternate;
   }
 
   .dd4:hover {
-    transform: translateX(-59.5%) translateY(0%) scale(2);
+    /*transform: translateX(-56%) translateY(0%) scale(2.5);*/
     z-index: 10;
+    animation: float4 2s infinite alternate;
   }
 
   .dd5:hover {
-    transform: translateX(59.5%) translateY(-10%) scale(2);
+    /*transform: translateX(56%) translateY(-10%) scale(2.5);*/
     z-index: 10;
+    animation: float5 2s infinite alternate;
   }
 
   .dd6:hover {
-    transform: translateX(-59.5%) translateY(-10%) scale(2);
+    /*transform: translateX(-56%) translateY(-10%) scale(2.5);*/
     z-index: 10;
+    animation: float6 2s infinite alternate;
   }
 
   .dd7:hover {
-    transform: translateX(59.5%) translateY(-120%) scale(2);
+    /*transform: translateX(56%) translateY(-120%) scale(2.5);*/
     z-index: 10;
+    animation: float7 2s infinite alternate;
   }
 
   .dd8:hover {
-    transform: translateX(-59.5%) translateY(-120%) scale(2);
+    /*transform: translateX(-56%) translateY(-120%) scale(2.5);*/
     z-index: 10;
+    animation: float8 2s infinite alternate;
   }
 
   .sobreMiContainer {
@@ -302,7 +450,7 @@ html, body {
   .sketchbookEspacio {
     background-color: transparent;
     color: white;
-    font-size: 32px;
+    font-size: 20px;
     width: 100%;
     height: auto;
     padding: 120px 0 80px 0;
@@ -339,7 +487,7 @@ html, body {
   #book {
     background: transparent;
     filter: drop-shadow(-8px 16px 12px #041d0f);
-    transform: scale(1.3);
+    transform: scale(1.5);
   }
 }
 
@@ -347,7 +495,7 @@ html, body {
   #book {
     background: transparent;
     filter: drop-shadow(-8px 16px 12px #041d0f);
-    transform: scale(1.25);
+    transform: scale(1.4);
   }
 }
 
@@ -355,7 +503,7 @@ html, body {
   #book {
     background: transparent;
     filter: drop-shadow(-8px 16px 12px #041d0f);
-    transform: scale(1.2);
+    transform: scale(1.25);
   }
 }
 
@@ -389,7 +537,7 @@ html, body {
   <section id="scrollSketchbook"></section>
 
   <div class="sketchbookContainer">
-    <div class="sketchbookEspacio">Dá vuelta las páginas<br>con tu dedo</div>
+    <div class="sketchbookEspacio">Dá vuelta las páginas con tu dedo</div>
     <div class="container-book">
       <div id="book">
         <div class="my-page">
