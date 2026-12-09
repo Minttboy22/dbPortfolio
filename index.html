@@ -449,6 +449,98 @@ html, body {
   }
 
   .sobreMi.quienSoy {
+    anchor-name: --sobremi;
+  }
+
+  .sobreMiDib.quienSoyDib {
+    position: absolute;
+    position-anchor: --sobremi;
+    bottom: anchor(bottom);
+    left: anchor(left);
+    margin-left: -45px;
+  }
+
+  .sobreMi.queHago {
+    anchor-name: --queHago;
+  }
+
+  .sobreMiDib.queHagoDib {
+    position: absolute;
+    position-anchor: --queHago;
+    bottom: anchor(bottom);
+    right: anchor(right);
+  }
+
+  .sobreMi.queVes {
+    anchor-name: --queVes;
+  }
+
+  .sobreMiDib.queVesDib {
+    position: absolute;
+    position-anchor: --queVes;
+    bottom: anchor(bottom);
+    left: anchor(left);
+    margin-left: -35px;
+  }
+
+  .sobreMiDib.quienSoyDib {
+    animation: imgFloat1 5s infinite alternate;
+  }
+
+  .sobreMiDib.queHagoDib {
+    animation: imgFloat2 4s infinite alternate;
+  }
+
+  .sobreMiDib.queVesDib {
+    animation: imgFloat3 6s infinite alternate;
+  }
+
+  @keyframes imgFloat1 {
+    0% {
+      transform: translateX(1%) translateY(5%) scale(0.9);
+    }
+    25%, 75% {
+      transform: translateX(0%) translateY(7%) scale(0.9);
+    }
+    50% {
+      transform: translateX(2%) translateY(4%) scale(0.9);
+    }
+    100% {
+      transform: translateX(-1%) translateY(6%) scale(0.9);
+    }
+  }
+
+  @keyframes imgFloat2 {
+    0% {
+      transform: translateX(9%) translateY(5%) scale(0.9);
+    }
+    50% {
+      transform: translateX(6%) translateY(4%) scale(0.9);
+    }
+    100% {
+      transform: translateX(8%) translateY(9%) scale(0.9);
+    }
+  }
+
+  @keyframes imgFloat3 {
+    0% {
+      transform: translateX(-1%) translateY(5%) scale(0.9);
+    }
+    25% {
+      transform: translateX(3%) translateY(6%) scale(0.9);
+    }
+    50% {
+      transform: translateX(2%) translateY(7%) scale(0.9);
+    }
+    75% {
+      transform: translateX(-2%) translateY(4%) scale(0.9);
+    }
+    100% {
+      transform: translateX(1%) translateY(8%) scale(0.9);
+    }
+  }
+
+  /*.sobreMi.quienSoy {
     transform: translateX(300px);
     filter: opacity(33%);
     animation: quienSoyMove linear forwards;
@@ -501,7 +593,7 @@ html, body {
       transform: translateX(0px);
       filter: opacity(100%);
     }
-  }
+  }*/
 
   .textoInt {
     font-size: 24px;
@@ -597,9 +689,12 @@ html, body {
   <div class="sobreMiContainer">
     <section id="scrollSobreMi">
     <div class="sobreMiEspacio">-</div>
-    <div class="sobreMi quienSoy"><img src="https://lh3.googleusercontent.com/d/1hAE0-ecEjIZ2hnYBs4rQW6Use07rOKrv"></div>
-    <div class="sobreMi queHago"><img src="https://lh3.googleusercontent.com/d/1UdFIAhL_dlHlM_Iv6u1pEjYI_RUJBSJQ"></div>
-    <div class="sobreMi queVes"><img src="https://lh3.googleusercontent.com/d/1oQ4g8MRRqOsPLUEeR4x2io5FXEMl81V4"></div>
+    <div class="sobreMi quienSoy"><img src="https://lh3.googleusercontent.com/d/1rghRDFaNWHdb2740TeTpLLUqPX_nJngG"></div>
+    <div class="sobreMi queHago"><img src="https://lh3.googleusercontent.com/d/1xY8-Gaq-zfWGfBtCuQEgz8teredXFvyL"></div>
+    <div class="sobreMi queVes"><img src="https://lh3.googleusercontent.com/d/1wHiG-TZP_DfizmrnM24ToFxQdZGTWX1X"></div>
+    <div class="sobreMiDib quienSoyDib"><img src="https://lh3.googleusercontent.com/d/1tKdJcUyefkv8U1svd-q39LBQZLv0dj4l"></div>
+    <div class="sobreMiDib queHagoDib"><img src="https://lh3.googleusercontent.com/d/1cEOyExFYDq2bdQHeDr6mcQNZA7vS86ax"></div>
+    <div class="sobreMiDib queVesDib"><img src="https://lh3.googleusercontent.com/d/1GpxTAcxS4mlyv9TxFoCaA2Oj4iuiCdI-"></div>
     </section>
   </div>
 
