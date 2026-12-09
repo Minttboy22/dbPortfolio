@@ -448,6 +448,61 @@ html, body {
     height: auto;
   }
 
+  .sobreMi.quienSoy {
+    transform: translateX(300px);
+    filter: opacity(33%);
+    animation: quienSoyMove linear forwards;
+    animation-timeline: scroll(root block);
+    animation-range: 0% 25%;
+  }
+
+    @keyframes quienSoyMove {
+    0% {
+      transform: translateX(300px);
+    }
+    32%, 100% {
+      transform: translateX(0px);
+      filter: opacity(100%);
+    }
+  }
+  
+  .sobreMi.queHago {
+    transform: translateX(300px);
+    filter: opacity(33%);
+    animation: queHagoMove linear forwards;
+    animation-timeline: scroll(root block);
+    animation-range: 0% 25%;
+  }
+
+    @keyframes queHagoMove {
+    0%, 36% {
+      transform: translateX(-300px);
+    }
+    68%, 100% {
+      transform: translateX(0px);
+      filter: opacity(100%);
+    }
+  }
+  
+  .sobreMi.queVes {
+    transform: translateX(300px);
+    filter: opacity(33%);
+    animation: queVesMove linear forwards;
+    animation-timeline: scroll(root block);
+    animation-range: 0% 25%;
+    animation-delay: 10s;
+  }
+
+    @keyframes queVesMove {
+    0%, 72% {
+      transform: translateX(300px);
+    }
+    100% {
+      transform: translateX(0px);
+      filter: opacity(100%);
+    }
+  }
+
   .textoInt {
     font-size: 24px;
     margin-top: 100px;
@@ -542,9 +597,9 @@ html, body {
   <div class="sobreMiContainer">
     <section id="scrollSobreMi">
     <div class="sobreMiEspacio">-</div>
-    <div class="sobreMi"><img src="https://lh3.googleusercontent.com/d/1hAE0-ecEjIZ2hnYBs4rQW6Use07rOKrv"></div>
-    <div class="sobreMi"><img src="https://lh3.googleusercontent.com/d/1UdFIAhL_dlHlM_Iv6u1pEjYI_RUJBSJQ"></div>
-    <div class="sobreMi"><img src="https://lh3.googleusercontent.com/d/1oQ4g8MRRqOsPLUEeR4x2io5FXEMl81V4"></div>
+    <div class="sobreMi quienSoy"><img src="https://lh3.googleusercontent.com/d/1hAE0-ecEjIZ2hnYBs4rQW6Use07rOKrv"></div>
+    <div class="sobreMi queHago"><img src="https://lh3.googleusercontent.com/d/1UdFIAhL_dlHlM_Iv6u1pEjYI_RUJBSJQ"></div>
+    <div class="sobreMi queVes"><img src="https://lh3.googleusercontent.com/d/1oQ4g8MRRqOsPLUEeR4x2io5FXEMl81V4"></div>
     </section>
   </div>
 
