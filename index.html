@@ -143,6 +143,12 @@ html, body {
     z-index: 20;
   }
 
+  .footer,
+  .volverArribaButton {
+  isolation: isolate;
+  transform: translateZ(0);
+}
+
   .social {
     background-color: #c04a1b;
     padding: 8px;
@@ -436,6 +442,8 @@ html, body {
     gap: 70px;
     width: 100%;
     margin-bottom: 200px;
+    position: relative;
+    isolation: isolate;
   }
 
   .sobreMi {
@@ -450,6 +458,10 @@ html, body {
 
   .sobreMi.quienSoy {
     anchor-name: --sobremi;
+  }
+
+  .sobreMiDib {
+    will-change: transform;
   }
 
   .sobreMiDib.quienSoyDib {
